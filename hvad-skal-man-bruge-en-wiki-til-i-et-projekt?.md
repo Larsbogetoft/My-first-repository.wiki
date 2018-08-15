@@ -1,0 +1,1 @@
+Jeg arbejder bare i denne wiki og ser hvordan den fungerer. Laver den en ny side hver gang jeg skriver noget og hvordan bliver det til en wiki?
